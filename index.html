@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion Planet - Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #1a3a3a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #2c5151;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 10px 15px;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 850px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+
+        .hero {
+            height: 250px;
+            background: #ddd url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1000') center/cover;
+            margin-bottom: 20px;
+        }
+
+        .griglia {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .box-prodotto {
+            width: 40%;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .box-prodotto img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .prezzo {
+            color: #e67e22;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .btn {
+            background: #1a3a3a;
+            color: white;
+            padding: 5px 10px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fashion Planet</h1>
+        <p>Negozio di abbigliamento online</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Uomo</a>
+        <a href="#">Donna</a>
+        <a href="#">Contatti</a>
+    </nav>
+
+    <div class="container">
+        <div class="hero"></div>
+
+        <h2 style="text-align:center">I nostri prodotti</h2>
+
+        <div class="griglia">
+            <div class="box-prodotto">
+                <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=400">
+                <p>Giacca Denim</p>
+                <p class="prezzo">49€</p>
+                <a href="#" class="btn">Dettagli</a>
+            </div>
+
+            <div class="box-prodotto">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400">
+                <p>Abito Estivo</p>
+                <p class="prezzo">35€</p>
+                <a href="#" class="btn">Dettagli</a>
+            </div>
+
+            <div class="box-prodotto">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400">
+                <p>Sneakers</p>
+                <p class="prezzo">70€</p>
+                <a href="#" class="btn">Dettagli</a>
+            </div>
+
+            <div class="box-prodotto">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400">
+                <p>Orologio</p>
+                <p class="prezzo">120€</p>
+                <a href="#" class="btn">Dettagli</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Fashion Planet Store
+    </footer>
+
+</body>
+</html>
